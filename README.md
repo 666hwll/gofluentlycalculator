@@ -7,7 +7,7 @@ to improve readability in the terminal with proactive simplicity
 - [x] the closest thing to minimalism while having a functioning calculator you could use (only stdlib) 🔥
 - [x] prevent someone from using google.com as calculator 
 - replacing the gnome calculator and my Mathprint TI
-- optimization of that mess lol
+- optimization
 - debian package for pi-apps and new releases; planning to make a windows version 
 ### Installation:
 ``` bash
